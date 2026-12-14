@@ -1,0 +1,25 @@
+{
+  "skill_name": "international-water-law",
+  "version": "1.0.0",
+  "default_data_roots": [
+    "E:\\TFDDtbrb_res_data",
+    "D:\\BaiduSyncdisk\\reservoir_transboundary_basin\\data"
+  ],
+  "local_datasets": {
+    "unified_events_long_table": "record_level_external_outcome_applicability_upgrade_v1_20260817_112100/all_water_event_record_long_table_v1.csv",
+    "event_issue_coded": "record_level_external_outcome_applicability_upgrade_v1_20260817_112100/event_issue_family_coded_records_v1.csv",
+    "unified_treaty_rbo_table": "record_level_external_outcome_applicability_upgrade_v1_20260817_112100/all_treaty_rbo_record_long_table_v1.csv",
+    "treaty_rbo_provision_coded": "record_level_external_outcome_applicability_upgrade_v1_20260817_112100/treaty_rbo_provision_coded_records_v1.csv",
+    "tfdd_event_master": "TFDD_data/event/EventMaster111710.xls",
+    "tfdd_treaties_master": "TFDD_data/treaty/MasterTreatiesDB_20230213.xlsx",
+    "tfdd_rbo_master": "TFDD_data/RBO/TFDD_RBODatabase_20131015_unlock (1).xlsx",
+    "gdelt_common_terms": "TFDD_data/GDELT/strict_filter_redesign_v2_20260818/water_event_source_common_terms_v1.csv"
+  },
+  "live_apis": {
+    "gdelt_doc_endpoint": "https://api.gdeltproject.org/api/v2/doc/doc",
+    "reliefweb_endpoint": "https://api.reliefweb.int/v1/reports",
+    "openalex_works_endpoint": "https://api.openalex.org/works",
+    "crossref_works_endpoint": "https://api.crossref.org/works"
+  },
+  "notes": "Override local data root via WATER_LAW_DATA_DIR environment variable. All bundled references and live API scripts work even without local TFDD files."
+}

@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Keep large/private local datasets & exports out of Git
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.zip
+*.pdf
+*.docx
+*.pptx

@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "description": "Empirically validated transboundary water-governance query lexicon and false-positive exclusion rules derived from WCC, WARICC, TFDD, Karesdotter 1951-2019, and GDELT V2-V5 strict-filter audits.",
+    "design_rule": "Every live GDELT or web query MUST combine (1) a water-system object anchor AND (2) a transboundary/named-basin anchor AND (3) a water-qualified governance/event anchor. Generic words like 'agreement', 'allocation', 'conflict', or 'water' alone produce high false-positive rates."
+  },
+  "water_object_anchors": [
+    "river", "basin", "watercourse", "reservoir", "dam", "hydropower",
+    "irrigation", "canal", "aquifer", "groundwater", "delta", "water supply"
+  ],
+  "explicit_transboundary_anchors": [
+    "transboundary", "cross-border", "shared river", "shared basin",
+    "international river", "international watercourse", "riparian",
+    "upstream downstream", "border river", "water treaty", "river commission"
+  ],
+  "governance_event_families": {
+    "conflict_dispute": [
+      "water dispute", "water conflict", "river dispute", "dam dispute",
+      "water tension", "water cut-off", "water sharing dispute", "treaty suspension"
+    ],
+    "cooperation_treaty": [
+      "water treaty", "water agreement", "river commission", "basin commission",
+      "joint monitoring", "water diplomacy", "transboundary water cooperation",
+      "data sharing", "prior consultation"
+    ],
+    "allocation_flow": [
+      "water allocation", "water sharing", "water rights", "water diversion",
+      "inter-basin transfer", "emergency water release", "reservoir release",
+      "environmental flow", "minimum flow"
+    ],
+    "infrastructure_hydro": [
+      "hydropower dam", "transboundary dam", "upstream dam", "reservoir filling",
+      "barrage", "mainstream dam", "sediment trapping"
+    ],
+    "drought_quality_emergency": [
+      "transboundary drought", "river pollution", "chemical spill",
+      "salinity intrusion", "water contamination", "flood warning",
+      "aquifer depletion"
+    ]
+  },
+  "false_positive_exclusions": [
+    "transboundary haze", "air pollution", "wildfire smoke",
+    "maritime boundary", "territorial waters", "south china sea",
+    "shipping lane", "fisheries EEZ", "ocean warming",
+    "bottled water", "water sports"
+  ],
+  "named_major_basins": {
+    "MEKO": ["Mekong", "Lancang", "Tonle Sap", "Mekong River Commission", "MRC"],
+    "INDU": ["Indus", "Indus Waters Treaty", "Chenab", "Jhelum", "Sutlej", "Kishenganga"],
+    "NILE": ["Nile", "Blue Nile", "GERD", "Grand Ethiopian Renaissance Dam", "Nile Basin Initiative"],
+    "GANG": ["Ganges", "Ganga", "Brahmaputra", "Teesta", "Farakka", "Yarlung Tsangpo"],
+    "TIGE": ["Tigris", "Euphrates", "Shatt al-Arab", "Ilisu Dam"],
+    "JORD": ["Jordan River", "Yarmouk", "Dead Sea"],
+    "DANU": ["Danube", "ICPDR"],
+    "RHIN": ["Rhine", "ICPR"],
+    "COLO": ["Colorado River", "IBWC", "CILA", "Minute 323", "Minute 330"],
+    "RIOG": ["Rio Grande", "Rio Bravo", "IBWC", "Minute 242"],
+    "LPLA": ["La Plata", "Parana", "Paraguay", "Uruguay River", "Guarani Aquifer"],
+    "ARAL": ["Aral Sea", "Amu Darya", "Syr Darya", "Rogun Dam", "Qosh Tepa"],
+    "HELM": ["Helmand", "Hirmand", "Kamal Khan Dam"],
+    "AMUR": ["Amur", "Heilongjiang", "Argun"],
+    "SENE": ["Senegal River", "OMVS"],
+    "ZAMB": ["Zambezi", "ZAMCOM", "Kariba"],
+    "ORAN": ["Orange River", "Senqu", "ORASECOM", "Stampriet"],
+    "OKAV": ["Okavango", "OKACOM"],
+    "SILA": ["Silala"]
+  }
+}
